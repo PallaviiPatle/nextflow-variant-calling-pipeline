@@ -1,0 +1,36 @@
+# Nextflow core
+.nextflow*
+work/
+
+# Output directories
+results/
+
+# Logs
+*.log
+.nextflow.log*
+
+# Intermediate pipeline files
+*.bam
+*.bai
+*.sam
+*.vcf
+*.pileup
+
+# Compressed input/output (optional ignore)
+
+*.fastq.gz
+
+# Temporary files
+*.tmp
+*.temp
+
+# Conda environment
+.env
+.conda
+
+# System files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
